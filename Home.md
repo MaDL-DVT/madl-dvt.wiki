@@ -1,7 +1,3 @@
-## Welcome to the madl-dvt wiki!
+Welcome to the madl-dvt wiki!
 
-
-### Language Documentation
-
-
--[Language Reference Manual](language-reference-manual)
+[Language Reference Manual](language-reference-manual)
