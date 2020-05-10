@@ -18,7 +18,7 @@ The FSM has two inputs and two outputs. It FSM reads from the first input, writi
 Models of **n** levels of go/no go blocks (each block consists of two FSMs) are constructed by composing 2<sup>n-1</sup> go/no go blocks as a balanced binary tree. The output channels of two adjacent blocks on one level are used as input channels of a block on the next level in the tree.
 
 Go/no go models with deadlocks are obtained by modifying one FSM in a go/no go block whose inputs are not connected to another block as follows.
-We add a new state with a self-loop reading **1** from the first input channel, $i$. We add a transition that reads $0$ from $i$ from the initial state of the FSM to this new state.
-The new state is reachable, channel $i$ is blocked for $0$, and all output channels are idle.
+We add a new state with a self-loop reading *ok* from the first input channel, *i*. We add a transition that reads *nok* from *i* from the initial state of the FSM to this new state.
+The new state is reachable, channel *i* is blocked for *nok*, and all output channels are idle.
 
 ### Power domain models.
