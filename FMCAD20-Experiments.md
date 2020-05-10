@@ -8,5 +8,6 @@ On this page we provide information related to the experiments described in Effe
 ## Description of the models used in the paper.
 
 ### Go/no go models.
+![Go/no go automaton](https://github.com/MaDL-DVT/madl-dvt/tree/master/docs/images/gng.png)
 
 ### Power domain models.
