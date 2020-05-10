@@ -12,6 +12,6 @@ Go/no go FSM.
 ![Go/no go FSM](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/gng.png)
 
 Go/no go block.
-![Go/no go block](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/block.png)
+![Go/no go block](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/block.png | width=100)
 
 ### Power domain models.
