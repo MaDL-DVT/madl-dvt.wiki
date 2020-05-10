@@ -4,3 +4,5 @@ On this page we provide information related to the experiments described in Effe
 
 1. Make sure that the folder with dlockdetect is in the system path.
 2. Execute "python3 fmcad_experiments.py [output_file]". You can find fmcad_experiments.py and the corresponding experimental xMAS models in madl-dvt/examples/.
+
+### Description of the models used in the paper.
