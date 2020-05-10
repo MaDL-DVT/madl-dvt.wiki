@@ -1,5 +1,3 @@
-On this page we provide information related to the experiments described in Effective System Level Liveness Verification (FMCAD20 submission).
-
 ## To reproduce the experiments with idle and block equations for xMAS FSMs
 
 If you already installed MaDL-DVT, skip 1-3.
