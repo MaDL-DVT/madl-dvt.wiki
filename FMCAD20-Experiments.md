@@ -22,3 +22,7 @@ We add a new state with a self-loop reading *ok* from the first input channel, *
 The new state is reachable, channel *i* is blocked for *nok*, and all output channels are idle.
 
 ### Power domain models.
+
+Systems on chip require power efficiency. This is achieved by a power control architecture that turns power domains on and off depending on the needs of an application. For our experiments, we model a dynamic power management policy, which is an abstraction of the ones used in industrial practice. 
+
+A power domain controller powers on the domain when a device belonging to the domain shows activity. When there is no activity within the power domain, and all device controllers indicate that their respective devices are turned off, the power domain controller cuts power.
