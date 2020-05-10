@@ -8,8 +8,7 @@ On this page we provide information related to the experiments described in Effe
 ## Description of the models used in the paper.
 
 ### Go/no go models.
-Go/no go FSM.
-
+The ``go/no go'' models are built as follows. The basic building block is the FSM, depicted below:
 ![Go/no go FSM](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/gng.png)
 
 Go/no go block.
