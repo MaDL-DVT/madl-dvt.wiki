@@ -36,6 +36,7 @@ and the device FSM:
 ![Device](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/device.png)
 
 We also connect a source to the input of every activity generator.  The device FSM reacts to turn onand turn off requests.  Note that a turn off request can be denied.  Device controllers are modeledby the following FSM:
+
 ![Device controller](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/controller.png)
 
 A device controller responds to activity, by requesting to turn on the corresponding device.  Upon turning on the device, the controller sends a turned on signal tothe power domain controller.  In the absence of activity, the controller sends a turn off request tothe device, and in case the request is not denied, the controller sends a turned off signal furtherto the domain power controller.  Activity and powered on signals are combined using the FSMdepicted in Figure 11d.  We scale the power domain models by adding more power domains andmore device-controller pairs to domains.
