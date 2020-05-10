@@ -27,7 +27,7 @@ Systems on chip require power efficiency. This is achieved by a power control ar
 
 A power domain controller powers on the domain when a device belonging to the domain shows activity. When there is no activity within the power domain, and all device controllers indicate that their respective devices are turned off, the power domain controller cuts power.
 
-Within every power domain, there is a number of device-controller pairs.  Devices are modeledusing two FSMs:  the activity generation FSM:
+Within every power domain, there is a number of device-controller pairs.  Devices are modelled using two FSMs:  the activity generation FSM:
 
 ![Activity generator](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/activity.png)
 
@@ -35,8 +35,16 @@ and the device FSM:
 
 ![Device](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/device.png)
 
-We also connect a source to the input of every activity generator.  The device FSM reacts to turn onand turn off requests.  Note that a turn off request can be denied.  Device controllers are modeledby the following FSM:
+We also connect a source to the input of every activity generator.  The device FSM reacts to turn on and turn off requests.  Note that a turn off request can be denied.  Device controllers are modelled by the following FSM:
 
 ![Device controller](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/controller.png)
 
-A device controller responds to activity, by requesting to turn on the corresponding device.  Upon turning on the device, the controller sends a turned on signal tothe power domain controller.  In the absence of activity, the controller sends a turn off request tothe device, and in case the request is not denied, the controller sends a turned off signal furtherto the domain power controller.  Activity and powered on signals are combined using the FSMdepicted in Figure 11d.  We scale the power domain models by adding more power domains andmore device-controller pairs to domains.
+A device controller responds to activity, by requesting to turn on the corresponding device.  Upon turning on the device, the controller sends a turned on signal to the power domain controller.  In the absence of activity, the controller sends a turn off request to the device, and in case the request is not denied, the controller sends a turned off signal further to the domain power controller.  Activity and powered on signals are combined using the the following FSM:
+
+![Signal combo](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/combo.png)
+
+An example of a power domain with two device-controller pairs is depicted below:
+
+![Power domain](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/domain)
+
+We scale the power domain models by adding more power domains. Note, that in our experimental set, every power domain consists of five device-controller pairs.
