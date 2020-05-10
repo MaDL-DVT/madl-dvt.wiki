@@ -3,12 +3,14 @@ On this page we provide information related to the experiments described in Effe
 ## To reproduce the experiments with idle and block equations for xMAS FSMs
 
 If you already installed MaDL-DVT, skip 1-3.
+
 MaDL-DVT installation.
 1. Clone the repo.
 2. Install the latest stack by executing either "curl -sSL https://get.haskellstack.org/ | sh" or "wget -qO- https://get.haskellstack.org/ | sh"
 3. Execute "stack build" from the project folder.
 
 Experiments, reported in our FMCAD20 submission can be reproduced as follows.
+
 4. Make sure that the folder with dlockdetect is in the system path.
 5. Execute "python3 fmcad_experiments.py [output_file]". You can find fmcad_experiments.py and the corresponding experimental xMAS models in madl-dvt/examples/.
 
