@@ -1,4 +1,4 @@
-## To reproduce the experiments with idle and block equations for xMAS FSMs
+## Instructions to reproduce the experiments
 
 If you already installed MaDL-DVT, skip 1-3.
 
