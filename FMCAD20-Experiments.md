@@ -7,4 +7,6 @@ On this page we provide information related to the experiments described in Effe
 
 ### Description of the models used in the paper.
 
-##Go-No Go models.
+## Go/no go models.
+
+## Power domain models.
