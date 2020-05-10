@@ -48,3 +48,5 @@ An example of a power domain with two device-controller pairs is depicted below:
 ![Power domain](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/domain.png)
 
 We scale the power domain models by adding more power domains. Note, that in our experimental set, every power domain consists of five device-controller pairs.
+
+Power domain models with a deadlock are created by changing one of the device controller FSMs such that in its **off** state it expects to read *act(0)*, and in its **on** state, it expects to read *act(1)*, which leads to synchronisation issues and deadlocks.
