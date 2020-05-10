@@ -28,9 +28,11 @@ Systems on chip require power efficiency. This is achieved by a power control ar
 A power domain controller powers on the domain when a device belonging to the domain shows activity. When there is no activity within the power domain, and all device controllers indicate that their respective devices are turned off, the power domain controller cuts power.
 
 Within every power domain, there is a number of device-controller pairs.  Devices are modeledusing two FSMs:  the activity generation FSM:
+
 ![Activity generator](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/activity.png)
 
 and the device FSM:
+
 ![Device](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/device.png)
 
 We also connect a source to the input of every activity generator.  The device FSM reacts to turn onand turn off requests.  Note that a turn off request can be denied.  Device controllers are modeledby the following FSM:
