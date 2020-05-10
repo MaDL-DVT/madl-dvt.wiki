@@ -45,6 +45,6 @@ A device controller responds to activity, by requesting to turn on the correspon
 
 An example of a power domain with two device-controller pairs is depicted below:
 
-![Power domain](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/domain)
+![Power domain](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/domain.png)
 
 We scale the power domain models by adding more power domains. Note, that in our experimental set, every power domain consists of five device-controller pairs.
