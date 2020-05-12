@@ -46,7 +46,11 @@ We also connect a source to the input of every activity generator.  The device F
 
 ![Device controller](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/controller.png)
 
-A device controller responds to activity, by requesting to turn on the corresponding device.  Upon turning on the device, the controller sends a turned on signal to the power domain controller.  In the absence of activity, the controller sends a turn off request to the device, and in case the request is not denied, the controller sends a turned off signal further to the domain power controller.  Activity and powered on signals are combined using the the following FSM:
+A device controller responds to activity, by requesting to turn on the corresponding device.  Upon turning on the device, the controller sends a turned on signal to the power domain controller (which is similar to the device controller, except that it has no request output):
+
+![Signal combo](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/top.png)  
+
+In the absence of activity, the controller sends a turn off request to the device, and in case the request is not denied, the controller sends a turned off signal further to the domain power controller.  Activity and powered on signals are combined using the the following FSM:
 
 ![Signal combo](https://github.com/MaDL-DVT/madl-dvt/blob/master/docs/images/combo.png)
 
